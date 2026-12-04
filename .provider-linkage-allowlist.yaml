@@ -3,6 +3,8 @@
 # entire nous ergon system runs through the krepis router). Schema:
 # nousergon-lib scripts/provider_linkage_guard.py::load_allowlist. Replaces
 # the retired .openrouter-allowlist.yaml (there was none in this repo).
+#
+# Re-examined 2026-12-04 (90-day horizon, expires 2027-03-04): grep of the tree finds ANTHROPIC_API_KEY only inside the denylist of tests/test_no_secret_environ_reads.py; no os.environ/getenv read of any provider key exists; guard still matches the entry (not stale).
 schema_version: 1
 entries:
   - path: tests/test_no_secret_environ_reads.py
@@ -11,5 +13,5 @@ entries:
       `_PINNED_SECRETS` asserts ANTHROPIC_API_KEY is NEVER read via
       os.environ.get/getenv anywhere in the tree -- a regression test for
       the literal's ABSENCE, same shape as nousergon-data's identical entry.
-    expires: "2026-11-27"
+    expires: "2027-03-04"
     tracking: alpha-engine-config-I9295
