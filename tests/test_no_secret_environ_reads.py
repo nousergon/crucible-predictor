@@ -1,3 +1,4 @@
+# provider-linkage-guard: asserts-absence -- this test lists provider credentials that must never be read.
 """Regression: no module in this repo reads a secret via ``os.environ.get``.
 
 After the 2026-05-12 ``.env`` → SSM migration (PR 4 of the arc), every
