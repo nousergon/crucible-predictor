@@ -41,7 +41,7 @@ krepis[flow-doctor]==0.59.161  # raised to 0.59.129 for alpha-engine-config-I155
 # Bumped v0.124.156 -> v0.124.165 (alpha-engine-config-I11931), kept in lockstep
 # with requirements.txt -- see that file's comment.
 nousergon-lib[arcticdb,flow-doctor,contracts] @ git+https://github.com/nousergon/nousergon-lib@v0.124.165
-numpy>=2.5.2,<3
+numpy>=2.5.5,<3
 pandas>=2.0.0,<3
 pyarrow>=25.0.1
 yfinance>=1.7.0
