@@ -112,7 +112,7 @@ arcticdb>=6.23.0,<7  # alpha-engine-config-I14262: 7.0.0 changed the static-sche
 # resolver-luck-dependent.
 catboost>=1.2.10
 optuna>=4.9.0
-pytest>=9.1.1
+pytest>=9.2.0
 # shap was dropped 2026-07-18 (operator ruling on PR#401): zero import sites
 # in this codebase, and its hard `numba` dep caps numpy <2.5 in every release
 # through 0.66.0, unresolvable against the numpy>=2.5.1 floor above. Re-add
